@@ -1,0 +1,46 @@
+.priceFilter {
+  padding: var(--spacing-md) 0;
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.ranges {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.rangeLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-sm) 0;
+  cursor: pointer;
+  transition: color var(--transition-base);
+}
+
+.rangeLabel:hover {
+  color: var(--color-primary);
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: var(--color-primary);
+}
+
+.labelText {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  transition: color var(--transition-base);
+}
+
+.rangeLabel:hover .labelText {
+  color: var(--text-primary);
+}

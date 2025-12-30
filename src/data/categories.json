@@ -1,0 +1,32 @@
+[
+  {
+    "id": "electronics",
+    "name": "Electronics",
+    "icon": "FaLaptop",
+    "description": "Gadgets, devices, and tech products"
+  },
+  {
+    "id": "clothing",
+    "name": "Clothing",
+    "icon": "FaTshirt",
+    "description": "Fashion and apparel"
+  },
+  {
+    "id": "books",
+    "name": "Books",
+    "icon": "FaBook",
+    "description": "Books and educational materials"
+  },
+  {
+    "id": "home",
+    "name": "Home & Living",
+    "icon": "FaHome",
+    "description": "Furniture and home decor"
+  },
+  {
+    "id": "beauty",
+    "name": "Beauty",
+    "icon": "FaSpa",
+    "description": "Beauty and personal care products"
+  }
+]
